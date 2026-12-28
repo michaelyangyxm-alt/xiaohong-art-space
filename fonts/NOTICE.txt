@@ -1,0 +1,1 @@
+The exhibition uses Allison, Baskervville and DM Sans. Each font family is distributed with its SIL Open Font License in this directory.
